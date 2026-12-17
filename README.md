@@ -10,7 +10,13 @@ cd Passwortgenerator
 python -m pip install -e .
 ```
 
-## GUI verwenden
+## GUI mit „Run Python File“ starten
+
+Öffne im Projektordner die Datei [Passwortgenerator.py](Passwortgenerator.py)
+und wähle in VS Code **Run Python File**. Diese Datei richtet den
+Quellcode-Pfad automatisch ein und startet die GUI.
+
+## GUI über die Kommandozeile verwenden
 
 Nach der Installation:
 
