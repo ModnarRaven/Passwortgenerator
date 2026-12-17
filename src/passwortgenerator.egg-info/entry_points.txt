@@ -1,0 +1,3 @@
+[console_scripts]
+passwortgenerator = passwortgenerator.cli:main
+passwortgenerator-gui = passwortgenerator.gui:main
